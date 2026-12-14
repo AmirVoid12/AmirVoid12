@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="support my work: amirvoid12.ir/donate">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a4148"/>
+      <stop offset=".45" stop-color="#05191d"/>
+      <stop offset="1" stop-color="#010607"/>
+    </linearGradient>
+    <linearGradient id="dglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4fffb" stop-opacity=".97"/>
+      <stop offset=".55" stop-color="#5eead4" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#0ea5b7" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="dtext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0fffd"/>
+      <stop offset="1" stop-color="#76f0e1"/>
+    </linearGradient>
+    <linearGradient id="dline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#22b8cf" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#22b8cf" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dhalo" cx=".14" cy=".5" r=".6">
+      <stop offset="0" stop-color="#2de2d0" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#2de2d0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <rect width="960" height="210" rx="28" fill="url(#dbg)"/>
+  <rect width="960" height="210" rx="28" fill="url(#dhalo)"/>
+  <rect x="1" y="1" width="958" height="208" rx="27" fill="none" stroke="#7ff5e6" stroke-opacity=".16" stroke-width="2"/>
+  <g transform="translate(130 105)">
+    <g filter="url(#dglow)" opacity=".8">
+      <path transform="translate(-48 -48) scale(4)" fill="#5eead4" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+    </g>
+    <g>
+      <path transform="translate(-48 -48) scale(4)" fill="url(#dglass)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      <animateTransform attributeName="transform" type="scale" values="1;1.07;1" dur="2.4s" repeatCount="indefinite" additive="sum"/>
+    </g>
+  </g>
+  <text x="236" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" fill="url(#dtext)">support my work</text>
+  <text x="238" y="136" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" fill="#6fb9b3">if my projects helped you, you can chip in.</text>
+  <g>
+    <rect x="238" y="152" width="168" height="38" rx="19" fill="#5eead4" fill-opacity=".22" stroke="#5eead4" stroke-opacity=".7" stroke-width="1.5"/>
+    <text x="322" y="177" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#b8fff5" text-anchor="middle">donate  &#8594;</text>
+  </g>
+  <text x="424" y="177" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#8ff7ea">amirvoid12.ir/donate</text>
+</svg>
