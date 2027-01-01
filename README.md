@@ -22,18 +22,19 @@ i keep this focused: these are the ones i actually know and use in real work.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/focus.svg"><img src="assets/light/focus.svg" alt="main language node.js, current focus java and typescript, long-term goal rust" width="100%"></picture>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nodejs-dark.svg"><img src="assets/icons/nodejs-light.svg" alt="nodejs" title="nodejs" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg"><img src="assets/icons/java-light.svg" alt="java" title="java" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/typescript-dark.svg"><img src="assets/icons/typescript-light.svg" alt="typescript" title="typescript" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/javascript-dark.svg"><img src="assets/icons/javascript-light.svg" alt="javascript" title="javascript" width="48" height="48"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/java-dark.svg"><img src="assets/icons/java-light.svg" alt="java" title="java" width="48" height="48"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/go-dark.svg"><img src="assets/icons/go-light.svg" alt="go" title="go" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rust-dark.svg"><img src="assets/icons/rust-light.svg" alt="rust" title="rust" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/go-dark.svg"><img src="assets/icons/go-light.svg" alt="go" title="go" width="48" height="48"></picture>
+  <br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/python-dark.svg"><img src="assets/icons/python-light.svg" alt="python" title="python" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/c-dark.svg"><img src="assets/icons/c-light.svg" alt="c" title="c" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/cpp-dark.svg"><img src="assets/icons/cpp-light.svg" alt="cpp" title="cpp" width="48" height="48"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/csharp-dark.svg"><img src="assets/icons/csharp-light.svg" alt="csharp" title="csharp" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/assembly-dark.svg"><img src="assets/icons/assembly-light.svg" alt="assembly" title="assembly" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/csharp-dark.svg"><img src="assets/icons/csharp-light.svg" alt="csharp" title="csharp" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/bash-dark.svg"><img src="assets/icons/bash-light.svg" alt="bash" title="bash" width="48" height="48"></picture>
 </p>
 
@@ -50,7 +51,7 @@ i keep this focused: these are the ones i actually know and use in real work.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-frameworks.svg"><img src="assets/light/sec-frameworks.svg" alt="frameworks and technologies" width="100%"></picture>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs-dark.svg"><img src="assets/icons/nextjs-light.svg" alt="nextjs" title="nextjs" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/vue-dark.svg"><img src="assets/icons/vue-light.svg" alt="vue" title="vue" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tailwind-dark.svg"><img src="assets/icons/tailwind-light.svg" alt="tailwind" title="tailwind" width="48" height="48"></picture>
@@ -62,7 +63,7 @@ i keep this focused: these are the ones i actually know and use in real work.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-databases.svg"><img src="assets/light/sec-databases.svg" alt="databases" width="100%"></picture>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mongodb-dark.svg"><img src="assets/icons/mongodb-light.svg" alt="mongodb" title="mongodb" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mysql-dark.svg"><img src="assets/icons/mysql-light.svg" alt="mysql" title="mysql" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mariadb-dark.svg"><img src="assets/icons/mariadb-light.svg" alt="mariadb" title="mariadb" width="48" height="48"></picture>
@@ -75,7 +76,7 @@ picked based on what the project actually needs.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-tools.svg"><img src="assets/light/sec-tools.svg" alt="tools and ides" width="100%"></picture>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/vscode-dark.svg"><img src="assets/icons/vscode-light.svg" alt="vscode" title="vscode" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/idea-dark.svg"><img src="assets/icons/idea-light.svg" alt="idea" title="idea" width="48" height="48"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/pycharm-dark.svg"><img src="assets/icons/pycharm-light.svg" alt="pycharm" title="pycharm" width="48" height="48"></picture>
@@ -88,7 +89,7 @@ picked based on what the project actually needs.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-os.svg"><img src="assets/light/sec-os.svg" alt="os" width="100%"></picture>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linux-dark.svg"><img src="assets/icons/linux-light.svg" alt="linux" title="linux" width="48" height="48"></picture>
   <img src="assets/icons/windows.svg" alt="windows" title="windows" width="48" height="48">
 </p>
