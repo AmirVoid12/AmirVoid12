@@ -45,7 +45,7 @@
     <text x="24" y="112" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4b6f6c">plus node.js, going deeper</text>
   </g>
   <g transform="translate(636 24)">
-    <rect width="288" height="132" rx="20" fill="#0d9488" fill-opacity=".07" stroke="#0d9488" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <rect width="288" height="132" rx="20" fill="#0d9488" fill-opacity=".07" stroke="#0d9488" stroke-opacity=".38" stroke-width="1.5"/>
     <g transform="translate(46 50)"><path d="M-12 12L12 -12M0 -12H12V0" fill="none" stroke="url(#fglass)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
     <text x="84" y="44" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#3f6f6c">long-term goal</text>
     <text x="84" y="76" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="url(#ftext)">rust</text>
