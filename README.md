@@ -91,7 +91,7 @@ picked based on what the project actually needs.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linux-dark.svg"><img src="assets/icons/linux-light.svg" alt="linux" title="linux" width="48" height="48"></picture>
-  <img src="assets/icons/windows.svg" alt="windows" title="windows" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/windows-dark.svg"><img src="assets/icons/windows-light.svg" alt="windows" title="windows" width="48" height="48"></picture>
 </p>
 
 linux mostly. windows when i have to.

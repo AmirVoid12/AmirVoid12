@@ -54,6 +54,23 @@
     <circle r="97" stroke="url(#bglass)" stroke-width="3"/>
   </g>
 
+  <text x="262" y="118" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="50" font-weight="800" fill="url(#btext)" fill-opacity=".95">deep, not wide.</text>
+  <text x="264" y="158" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" fill="#3f6f6c">backend  &#8250;  systems  &#8250;  networking</text>
+  <g fill="#0d9488" fill-opacity=".13" stroke="#0d9488" stroke-opacity=".5" stroke-width="1.5">
+    <rect x="262" y="198" width="92" height="30" rx="15"/>
+<rect x="363" y="198" width="120" height="30" rx="15"/>
+<rect x="492" y="198" width="64" height="30" rx="15"/>
+<rect x="565" y="198" width="46" height="30" rx="15"/>
+<rect x="620" y="198" width="64" height="30" rx="15"/>
+  </g>
+  <g font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" fill="#0f6b66" text-anchor="middle">
+    <text x="308" y="218">node.js</text>
+<text x="423" y="218">typescript</text>
+<text x="524" y="218">java</text>
+<text x="588" y="218">go</text>
+<text x="652" y="218">rust</text>
+  </g>
+
   <!-- terminal -->
   <g transform="translate(646 24)">
     <rect width="286" height="168" rx="14" fill="#ffffff" fill-opacity=".88" stroke="#0d9488" stroke-opacity=".42" stroke-width="1.5"/>
