@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="buy me a coffee: amirvoid12.ir/donate">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5f5f0"/>
+      <stop offset=".45" stop-color="#f1fbfa"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="dglass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".97"/>
+      <stop offset=".55" stop-color="#0d9488" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#0ea5b7" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="dtext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083b40"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="dline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#22b8cf" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#22b8cf" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dhalo" cx=".14" cy=".5" r=".6">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <rect width="960" height="210" rx="28" fill="url(#dbg)"/>
+  <rect width="960" height="210" rx="28" fill="url(#dhalo)"/>
+  <rect x="1" y="1" width="958" height="208" rx="27" fill="none" stroke="#0f8f85" stroke-opacity=".16" stroke-width="2"/>
+  <defs>
+    <pattern id="dg1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#0d9488" stroke-opacity=".085" stroke-width="1"/>
+    </pattern>
+    <pattern id="dg2" width="96" height="96" patternUnits="userSpaceOnUse">
+      <path d="M96 0H0V96" fill="none" stroke="#0f8f85" stroke-opacity=".16" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="dgf" gradientUnits="userSpaceOnUse" cx="300" cy="105" r="595">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <mask id="dgm"><rect width="960" height="210" fill="url(#dgf)"/></mask>
+  </defs>
+  <g mask="url(#dgm)">
+    <rect width="960" height="210" rx="28" fill="url(#dg1)"/>
+    <rect width="960" height="210" rx="28" fill="url(#dg2)"/>
+  </g>
+  <!-- realistic coffee cup with steam -->
+  <defs>
+    <linearGradient id="dcer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a4c52"/>
+      <stop offset=".22" stop-color="#0f8f85"/>
+      <stop offset=".45" stop-color="#2cc7bd"/>
+      <stop offset=".8" stop-color="#0d6b72"/>
+      <stop offset="1" stop-color="#06323a"/>
+    </linearGradient>
+    <linearGradient id="dcerv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="dsau" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b5258"/>
+      <stop offset=".3" stop-color="#0d9488"/>
+      <stop offset=".6" stop-color="#1ea8a6"/>
+      <stop offset="1" stop-color="#08373e"/>
+    </linearGradient>
+    <radialGradient id="dcof" cx=".4" cy=".35" r=".8">
+      <stop offset="0" stop-color="#a8703f"/>
+      <stop offset=".45" stop-color="#5a3419"/>
+      <stop offset="1" stop-color="#25130a"/>
+    </radialGradient>
+    <filter id="dsteam" x="-60%" y="-30%" width="220%" height="160%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <filter id="dsoft" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <g transform="translate(132 124) scale(.92)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- shadow on the table -->
+    <ellipse cx="4" cy="72" rx="84" ry="9" fill="#000" fill-opacity=".7" filter="url(#dsoft)"/>
+    <!-- saucer -->
+    <ellipse cx="0" cy="62" rx="80" ry="14" fill="url(#dsau)"/>
+    <ellipse cx="0" cy="59" rx="80" ry="13" fill="none" stroke="#d9fffb" stroke-opacity=".55" stroke-width="2"/>
+    <ellipse cx="0" cy="60" rx="52" ry="7.5" fill="#06262b" fill-opacity=".55"/>
+    <!-- handle -->
+    <path d="M42 0C76 -6 80 40 40 42L39 33C60 32 62 10 42 9Z" fill="url(#dcer)"/>
+    <path d="M44 3C70 0 74 32 45 36" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    <!-- body -->
+    <path d="M-46 -8C-46 30 -28 58 0 58C28 58 46 30 46 -8Z" fill="url(#dcer)"/>
+    <path d="M-46 -8C-46 30 -28 58 0 58C28 58 46 30 46 -8Z" fill="url(#dcerv)"/>
+    <path d="M-36 6C-35 26 -26 42 -14 49" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4"/>
+    <ellipse cx="0" cy="58" rx="22" ry="3.5" fill="#06323a"/>
+    <!-- rim and coffee -->
+    <ellipse cx="0" cy="-8" rx="46" ry="12.5" fill="#9ff7ec"/>
+    <ellipse cx="0" cy="-8" rx="46" ry="12.5" fill="none" stroke="#083b40" stroke-opacity=".9" stroke-width="2"/>
+    <ellipse cx="0" cy="-7" rx="39" ry="9.6" fill="url(#dcof)"/>
+    <ellipse cx="-8" cy="-9" rx="20" ry="4" fill="#d9a56a" fill-opacity=".5"/>
+    <ellipse cx="10" cy="-5" rx="9" ry="1.8" fill="#fff" fill-opacity=".25"/>
+    <!-- steam -->
+    <g fill="none" stroke="#0f2e31" stroke-width="7" filter="url(#dsteam)">
+      <path d="M-18 -22C-30 -36 -8 -46 -19 -60C-27 -70 -14 -78 -18 -92" opacity="0">
+        <animate attributeName="opacity" values="0;.75;0" dur="3.2s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 -12" dur="3.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M2 -24C-10 -38 14 -48 2 -62C-6 -72 8 -80 2 -96" opacity="0">
+        <animate attributeName="opacity" values="0;.8;0" dur="3.2s" begin="-1.1s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 -12" dur="3.2s" begin="-1.1s" repeatCount="indefinite"/>
+      </path>
+      <path d="M22 -22C10 -36 34 -46 22 -60C14 -70 28 -78 22 -92" opacity="0">
+        <animate attributeName="opacity" values="0;.7;0" dur="3.2s" begin="-2.1s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 10;0 -12" dur="3.2s" begin="-2.1s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <text x="236" y="98" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" fill="url(#dtext)">buy me a coffee</text>
+  <text x="238" y="136" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="19" fill="#3f6f6c">if my projects helped you, you can chip in.</text>
+  <g>
+    <rect x="238" y="152" width="168" height="38" rx="19" fill="#0d9488" fill-opacity=".22" stroke="#0d9488" stroke-opacity=".7" stroke-width="1.5"/>
+    <text x="322" y="177" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700" fill="#0b5d57" text-anchor="middle">donate  &#8594;</text>
+  </g>
+  <text x="424" y="177" font-family="'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" fill="#0f6b66">amirvoid12.ir/donate</text>
+</svg>
